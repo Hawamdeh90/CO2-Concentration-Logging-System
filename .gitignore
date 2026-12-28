@@ -1,0 +1,6 @@
+/build/
+/out/
+*.class
+/.idea/
+*.iml
+/co2_data.csv
