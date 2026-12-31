@@ -4,7 +4,7 @@
 ![Architecture](https://img.shields.io/badge/Architecture-Client%2FServer-blue?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Educational%20prototype-informational?style=flat-square)
 
-A Java client-server prototype for recording carbon dioxide (CO₂) concentration measurements. The project illustrates how distributed software can collect structured observations and preserve a timestamped record for later analysis.
+I developed this Java client-server prototype to explore how distributed applications can collect CO₂ concentration measurements and store timestamped observations for later analysis.
 
 ## System overview
 
@@ -71,7 +71,7 @@ The example row is illustrative. The commands are provided from source inspectio
 
 ## Academic and technical relevance
 
-This earlier software-engineering project demonstrates experience with networked applications, concurrent request handling and structured data collection. These are transferable foundations for research on reliable software, verification and human oversight. It is not an AI model, a validated environmental measurement instrument, or an empirical study of human oversight.
+Through this earlier software-engineering project, I gained experience with networked applications, concurrent request handling and structured data collection. It is an educational software prototype, not a validated environmental measurement instrument or an AI system.
 
 ## Limitations and future development
 
